@@ -1,0 +1,27 @@
+{
+    "passed": true,
+    "checks": [
+        "Intro blocks combat without spawning a second player",
+        "Player lands on native Tilemap collider",
+        "Horizontal movement accelerates and faces right",
+        "Airborne ascent uses Jump instead of Idle",
+        "Descent remains airborne",
+        "Dash grants actual damage immunity",
+        "Painted ground has solid transparent Tilemap collision and no invisible training platform",
+        "Melee active frame damages an enemy and grants energy",
+        "Player damage removes intended HP",
+        "Swept projectile collision damages the boss",
+        "Ranged fire consumes replenishable energy",
+        "Boss crosses half-health into enhanced patterns",
+        "Boss strategy executes repeated attack/recovery cycles",
+        "Boss uses distinct skills rather than a single loop",
+        "Final quarter activates phase three",
+        "Successful hits produce feedback events",
+        "Boss defeat enters a post-fight story beat",
+        "Victory clears pending arena hazards",
+        "Victory reaches replay screen",
+        "Reload resets health and boss engagement",
+        "Player death opens retry flow"
+    ],
+    "failures": []
+}

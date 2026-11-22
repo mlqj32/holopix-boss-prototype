@@ -1,0 +1,36 @@
+{
+    "passed": true,
+    "checks": [
+        "Opening has one live looping source for the configured BGM",
+        "Streaming music has protected voice priority and is independent of world-audio pause",
+        "Only one BGM owner exists",
+        "Playback advances normally without restarting every update",
+        "Before death: actual streaming clip crosses its end and keeps playing from the beginning without a watchdog restart",
+        "Menu pause leaves music playing at reduced nonzero volume",
+        "Actual ultimate starts for audio-duck regression",
+        "Ultimate pauses world sound while BGM keeps playing quietly",
+        "Music playhead advances during the protected cinematic",
+        "Ultimate completion restores full music volume and world audio",
+        "Unexpected stopped playback automatically recovers",
+        "Death 1: music remains live on the defeat screen",
+        "Death 1: music playhead continues advancing",
+        "Retry 1: new scene automatically creates and starts its own looping BGM",
+        "Retry 1: no duplicate music or stale mute/pause",
+        "After retry 1: actual streaming clip crosses its end and keeps playing from the beginning without a watchdog restart",
+        "Death 2: music remains live on the defeat screen",
+        "Death 2: music playhead continues advancing",
+        "Retry 2: new scene automatically creates and starts its own looping BGM",
+        "Retry 2: no duplicate music or stale mute/pause",
+        "After retry 2: actual streaming clip crosses its end and keeps playing from the beginning without a watchdog restart",
+        "Native music DSP processes sample blocks through the silent output probe",
+        "Isolated BGM produces nonzero decoded samples before the test probe silences hardware output"
+    ],
+    "failures": [],
+    "clipSeconds": 143.56898498535157,
+    "sourceOutputPeak": 0.21565662324428559,
+    "loopPlayheads": [
+        0.8433106541633606,
+        0.8219954371452332,
+        0.8219954371452332
+    ]
+}

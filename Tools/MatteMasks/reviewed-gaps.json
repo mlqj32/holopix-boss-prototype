@@ -1,0 +1,350 @@
+[
+  {
+    "source": "萝薇站立.zip",
+    "index": 0,
+    "mask": "Idle_0.png",
+    "pixels": 1453
+  },
+  {
+    "source": "萝薇站立.zip",
+    "index": 2,
+    "mask": "Idle_2.png",
+    "pixels": 1411
+  },
+  {
+    "source": "萝薇站立.zip",
+    "index": 4,
+    "mask": "Idle_4.png",
+    "pixels": 1241
+  },
+  {
+    "source": "萝薇站立.zip",
+    "index": 6,
+    "mask": "Idle_6.png",
+    "pixels": 1155
+  },
+  {
+    "source": "萝薇站立.zip",
+    "index": 8,
+    "mask": "Idle_8.png",
+    "pixels": 1157
+  },
+  {
+    "source": "萝薇站立.zip",
+    "index": 10,
+    "mask": "Idle_10.png",
+    "pixels": 1271
+  },
+  {
+    "source": "萝薇站立.zip",
+    "index": 12,
+    "mask": "Idle_12.png",
+    "pixels": 1340
+  },
+  {
+    "source": "萝薇站立.zip",
+    "index": 14,
+    "mask": "Idle_14.png",
+    "pixels": 1385
+  },
+  {
+    "source": "萝薇站立.zip",
+    "index": 16,
+    "mask": "Idle_16.png",
+    "pixels": 1380
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 2,
+    "mask": "Run_2.png",
+    "pixels": 1574
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 3,
+    "mask": "Run_3.png",
+    "pixels": 1136
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 4,
+    "mask": "Run_4.png",
+    "pixels": 964
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 5,
+    "mask": "Run_5.png",
+    "pixels": 823
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 6,
+    "mask": "Run_6.png",
+    "pixels": 1294
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 8,
+    "mask": "Run_8.png",
+    "pixels": 207
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 9,
+    "mask": "Run_9.png",
+    "pixels": 779
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 10,
+    "mask": "Run_10.png",
+    "pixels": 1442
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 11,
+    "mask": "Run_11.png",
+    "pixels": 642
+  },
+  {
+    "source": "萝薇跑步.zip",
+    "index": 12,
+    "mask": "Run_12.png",
+    "pixels": 748
+  },
+  {
+    "source": "萝薇攻击1.zip",
+    "index": 7,
+    "mask": "Melee1_7.png",
+    "pixels": 559
+  },
+  {
+    "source": "萝薇攻击1.zip",
+    "index": 10,
+    "mask": "Melee1_10.png",
+    "pixels": 535
+  },
+  {
+    "source": "萝薇攻击1.zip",
+    "index": 15,
+    "mask": "Melee1_15.png",
+    "pixels": 829
+  },
+  {
+    "source": "萝薇攻击1.zip",
+    "index": 18,
+    "mask": "Melee1_18.png",
+    "pixels": 616
+  },
+  {
+    "source": "萝薇攻击1.zip",
+    "index": 23,
+    "mask": "Melee1_23.png",
+    "pixels": 1690
+  },
+  {
+    "source": "萝薇攻击1.zip",
+    "index": 28,
+    "mask": "Melee1_28.png",
+    "pixels": 689
+  },
+  {
+    "source": "萝薇攻击1.zip",
+    "index": 34,
+    "mask": "Melee1_34.png",
+    "pixels": 553
+  },
+  {
+    "source": "萝薇攻击1.zip",
+    "index": 39,
+    "mask": "Melee1_39.png",
+    "pixels": 650
+  },
+  {
+    "source": "萝薇重击.zip",
+    "index": 3,
+    "mask": "Melee2_3.png",
+    "pixels": 272
+  },
+  {
+    "source": "萝薇重击.zip",
+    "index": 6,
+    "mask": "Melee2_6.png",
+    "pixels": 273
+  },
+  {
+    "source": "萝薇重击.zip",
+    "index": 8,
+    "mask": "Melee2_8.png",
+    "pixels": 1164
+  },
+  {
+    "source": "萝薇重击.zip",
+    "index": 9,
+    "mask": "Melee2_9.png",
+    "pixels": 496
+  },
+  {
+    "source": "萝薇重击.zip",
+    "index": 10,
+    "mask": "Melee2_10.png",
+    "pixels": 168
+  },
+  {
+    "source": "萝薇重击.zip",
+    "index": 12,
+    "mask": "Melee2_12.png",
+    "pixels": 717
+  },
+  {
+    "source": "萝薇重击.zip",
+    "index": 14,
+    "mask": "Melee2_14.png",
+    "pixels": 1078
+  },
+  {
+    "source": "萝薇重击.zip",
+    "index": 16,
+    "mask": "Melee2_16.png",
+    "pixels": 385
+  },
+  {
+    "source": "萝薇重击.zip",
+    "index": 19,
+    "mask": "Melee2_19.png",
+    "pixels": 375
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 3,
+    "mask": "Melee3_3.png",
+    "pixels": 47
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 6,
+    "mask": "Melee3_6.png",
+    "pixels": 46
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 9,
+    "mask": "Melee3_9.png",
+    "pixels": 47
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 11,
+    "mask": "Melee3_11.png",
+    "pixels": 43
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 18,
+    "mask": "Melee3_18.png",
+    "pixels": 262
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 22,
+    "mask": "Melee3_22.png",
+    "pixels": 112
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 26,
+    "mask": "Melee3_26.png",
+    "pixels": 49
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 32,
+    "mask": "Melee3_32.png",
+    "pixels": 160
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 38,
+    "mask": "Melee3_38.png",
+    "pixels": 128
+  },
+  {
+    "source": "萝薇攻击3.zip",
+    "index": 42,
+    "mask": "Melee3_42.png",
+    "pixels": 236
+  },
+  {
+    "source": "萝薇攻击2.zip",
+    "index": 20,
+    "mask": "Shoot_20.png",
+    "pixels": 1047
+  },
+  {
+    "source": "萝薇攻击2.zip",
+    "index": 21,
+    "mask": "Shoot_21.png",
+    "pixels": 1063
+  },
+  {
+    "source": "萝薇攻击2.zip",
+    "index": 23,
+    "mask": "Shoot_23.png",
+    "pixels": 1507
+  },
+  {
+    "source": "萝薇攻击2.zip",
+    "index": 25,
+    "mask": "Shoot_25.png",
+    "pixels": 1411
+  },
+  {
+    "source": "萝薇攻击2.zip",
+    "index": 27,
+    "mask": "Shoot_27.png",
+    "pixels": 1405
+  },
+  {
+    "source": "萝薇倒地.zip",
+    "index": 0,
+    "mask": "Death_0.png",
+    "pixels": 1037
+  },
+  {
+    "source": "萝薇倒地.zip",
+    "index": 4,
+    "mask": "Death_4.png",
+    "pixels": 1158
+  },
+  {
+    "source": "萝薇倒地.zip",
+    "index": 7,
+    "mask": "Death_7.png",
+    "pixels": 1502
+  },
+  {
+    "source": "萝薇倒地.zip",
+    "index": 10,
+    "mask": "Death_10.png",
+    "pixels": 1176
+  },
+  {
+    "source": "萝薇倒地.zip",
+    "index": 12,
+    "mask": "Death_12.png",
+    "pixels": 897
+  },
+  {
+    "source": "萝薇倒地.zip",
+    "index": 14,
+    "mask": "Death_14.png",
+    "pixels": 584
+  },
+  {
+    "source": "萝薇倒地.zip",
+    "index": 16,
+    "mask": "Death_16.png",
+    "pixels": 662
+  }
+]

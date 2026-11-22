@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dded8f83807bd7444941953bf8418913, type: 3}
+  m_Name: RoviVisuals
+  m_EditorClassIdentifier: Assembly-CSharp::FrostForge.ActorVisuals
+  controller: {fileID: 9100000, guid: 356fe1c25a7eaa14e97057f93b8aa2b2, type: 2}
+  animations:
+  - state: Idle
+    clip: {fileID: 7400000, guid: 7ff0f9a404d3beb48bbe754781afbeed, type: 2}
+  - state: Run
+    clip: {fileID: 7400000, guid: ea8e081baa2328a42b740347ea26acd3, type: 2}
+  - state: Jump
+    clip: {fileID: 7400000, guid: 9c08e3d45d1024542ae2effc3103348c, type: 2}
+  - state: Fall
+    clip: {fileID: 7400000, guid: 8eb18df7d6cc4ff4e8c3d138cd54d529, type: 2}
+  - state: Dash
+    clip: {fileID: 7400000, guid: 89b25def752f3894999fb0555f0b8f19, type: 2}
+  - state: Melee1
+    clip: {fileID: 7400000, guid: 667d3f28dde0d9c4e928ddfb3cd4019f, type: 2}
+  - state: Melee2
+    clip: {fileID: 7400000, guid: 7a6e6f3a2fe5ae34d866a3eb56358ddc, type: 2}
+  - state: Melee3
+    clip: {fileID: 7400000, guid: 31ac97f7cc5963a41a99303e75e211b9, type: 2}
+  - state: Shoot
+    clip: {fileID: 7400000, guid: 8d34b86d9accc5749a8a5bbed874a5a5, type: 2}
+  - state: Hurt
+    clip: {fileID: 7400000, guid: e31688c3042f06a4abd682cd7dc21cd6, type: 2}
+  - state: Death
+    clip: {fileID: 7400000, guid: 308f8e969da564a42a653859011422cc, type: 2}
+  - state: Victory
+    clip: {fileID: 7400000, guid: d96bf8ff8a9149949a1deb26f13906b3, type: 2}
+  - state: Ultimate
+    clip: {fileID: 7400000, guid: f01ede601c09da043b00cd955b76bf85, type: 2}
+  - state: Land
+    clip: {fileID: 7400000, guid: 8ac07d9d2a52f834daeb6a2891e2e8e3, type: 2}
+  - state: Apex
+    clip: {fileID: 7400000, guid: f1cf197791f3dc14786b9ba9dea7fbff, type: 2}
+  - state: FallLoop
+    clip: {fileID: 7400000, guid: a8d9476997f63c042a11a4caf2b82df7, type: 2}
+  offset: {x: 0, y: 0}
+  scale: 1
+  sourceFacesRight: 1
+  portrait: {fileID: 21300000, guid: 6771d594c7147284d879d5dc3b97f4b6, type: 3}
+  alertPortrait: {fileID: 0}
+  relievedPortrait: {fileID: 0}
+  rangedMuzzles:
+  - sprite: {fileID: 21300000, guid: ebf18d2f22041cd4993a4d761154ea7c, type: 3}
+    localPosition: {x: 0.5875, y: 1.4458333}
+  - sprite: {fileID: 21300000, guid: 106f639e15e4bc0469f11e7acd6bce27, type: 3}
+    localPosition: {x: 0.5875, y: 1.4458333}
+  - sprite: {fileID: 21300000, guid: 31b5e05d6692f2b4b9802c15416ee003, type: 3}
+    localPosition: {x: 0.5875, y: 1.4458333}
+  - sprite: {fileID: 21300000, guid: cbecfe009a780b44fa7b17fac5293e1e, type: 3}
+    localPosition: {x: 0.5875, y: 1.4458333}
+  - sprite: {fileID: 21300000, guid: 09483f36a180e7149b347d55272783bc, type: 3}
+    localPosition: {x: 0.39166668, y: 1.4708333}
+  meleePalms:
+  - sprite: {fileID: 21300000, guid: 6c9280944aa098240bac27f998abaaae, type: 3}
+    localPosition: {x: 0.25833333, y: 1.3875}
+  - sprite: {fileID: 21300000, guid: 126373aebecfc6f4db749e3b2cf6cf85, type: 3}
+    localPosition: {x: 0.083333336, y: 1.3333334}
+  - sprite: {fileID: 21300000, guid: 397d5b62061804c478291e086123d821, type: 3}
+    localPosition: {x: 0.1625, y: 1.3583333}
+  - sprite: {fileID: 21300000, guid: 061b64a7ce975534db625da294baae89, type: 3}
+    localPosition: {x: 0.59583336, y: 1.4541667}
+  - sprite: {fileID: 21300000, guid: 3b41e7cad6bd6ea41b970093761398c5, type: 3}
+    localPosition: {x: 0.64166665, y: 1.3958334}
+  - sprite: {fileID: 21300000, guid: 69029d6948b43e64cae9661d8b0915d7, type: 3}
+    localPosition: {x: 0.6375, y: 1.3958334}
+  - sprite: {fileID: 21300000, guid: 8e23e7abb0183364695d33542707c9ea, type: 3}
+    localPosition: {x: 0.47916666, y: 1.4}
+  - sprite: {fileID: 21300000, guid: 9aa7fe6e9f201df4791313bfa631c5a5, type: 3}
+    localPosition: {x: 0.40833333, y: 1.3375}
+  - sprite: {fileID: 21300000, guid: ac85461b84949ee4cb738846fe46e58f, type: 3}
+    localPosition: {x: 0.3, y: 1.3083333}
+  - sprite: {fileID: 21300000, guid: c5791644cdfedac4da5be00858dd7389, type: 3}
+    localPosition: {x: 0.30416667, y: 1.3083333}
+  - sprite: {fileID: 21300000, guid: 931a615b33e2f1149b9e595d25dae693, type: 3}
+    localPosition: {x: 0.525, y: 1.3458333}
+  - sprite: {fileID: 21300000, guid: 18aed20cbbad02c4a88f877e01a03c70, type: 3}
+    localPosition: {x: 0.7, y: 1.3333334}
+  - sprite: {fileID: 21300000, guid: f54a5907ff31c064fbf662e21fac586c, type: 3}
+    localPosition: {x: 0.8041667, y: 1.3333334}
+  - sprite: {fileID: 21300000, guid: 550e2dfe3c77ab5498bdd001a9823da2, type: 3}
+    localPosition: {x: 0.8208333, y: 1.3208333}
+  - sprite: {fileID: 21300000, guid: f40e3b81c0f82da4cbdea6c2c8c5d47a, type: 3}
+    localPosition: {x: 0.81666666, y: 1.3208333}
+  - sprite: {fileID: 21300000, guid: adb976c3729cfae4bad12c4a1c4012b9, type: 3}
+    localPosition: {x: 0.6875, y: 1.3666667}
+  - sprite: {fileID: 21300000, guid: 64d75e192cde6434abf581e898306764, type: 3}
+    localPosition: {x: 0.3, y: 1.3083333}
+  - sprite: {fileID: 21300000, guid: 3d10f8c4b21f812478d5409b2df765e4, type: 3}
+    localPosition: {x: -0.19583334, y: 0.9916667}
+  - sprite: {fileID: 21300000, guid: 1c1db3fb0b06e9947ab85c4a8fdf581c, type: 3}
+    localPosition: {x: -0.22083333, y: 1}
+  - sprite: {fileID: 21300000, guid: e2db9bf25df608a47bf68574228bae86, type: 3}
+    localPosition: {x: -0.2, y: 0.97083336}
+  - sprite: {fileID: 21300000, guid: eb76ba1081b41924993cf90b068a560b, type: 3}
+    localPosition: {x: 0.6458333, y: 1.35}
+  - sprite: {fileID: 21300000, guid: 7e0089b333b04cb4dba75486384f1b2b, type: 3}
+    localPosition: {x: 0.54583335, y: 1.7791667}
+  - sprite: {fileID: 21300000, guid: 45028795e13bea04c9ee93cc74741a4c, type: 3}
+    localPosition: {x: 0.47083333, y: 1.775}
+  - sprite: {fileID: 21300000, guid: 102943b4729224045be6bc5005eeba98, type: 3}
+    localPosition: {x: 0.51666665, y: 1.7541667}
+  - sprite: {fileID: 21300000, guid: 8b8e2a34106bc5941ab5c5eb23e412d8, type: 3}
+    localPosition: {x: 0.5375, y: 1.75}
+  - sprite: {fileID: 21300000, guid: d89a5b725ba525245bb6f1a85959b624, type: 3}
+    localPosition: {x: 0.51666665, y: 1.7333333}
+  - sprite: {fileID: 21300000, guid: 71d60d3359661d141a45ad3db3eac956, type: 3}
+    localPosition: {x: -0.1125, y: 0.95}
+  - sprite: {fileID: 21300000, guid: acf15942d96e27a47a954c8c9f9b528d, type: 3}
+    localPosition: {x: -0.12916666, y: 0.95416665}
+  - sprite: {fileID: 21300000, guid: 5eb6c1a6963b89548a0cce26ec8ea082, type: 3}
+    localPosition: {x: -0.12083333, y: 0.95}

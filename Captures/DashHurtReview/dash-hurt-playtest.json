@@ -1,0 +1,29 @@
+{
+    "passed": true,
+    "checks": [
+        "Actual dash creates a short bounded trail, facing 1",
+        "Trail is faint, correctly mirrored and behind the original sorting layer, facing 1",
+        "A visible echo stays behind the moving player, facing 1",
+        "Echo stays at its captured world position and fades instead of following, facing 1",
+        "Dash immunity does not trigger a hurt cry, facing 1",
+        "All dash echoes expire shortly after dash ends, facing 1",
+        "Actual dash creates a short bounded trail, facing -1",
+        "Trail is faint, correctly mirrored and behind the original sorting layer, facing -1",
+        "A visible echo stays behind the moving player, facing -1",
+        "Echo stays at its captured world position and fades instead of following, facing -1",
+        "Dash immunity does not trigger a hurt cry, facing -1",
+        "All dash echoes expire shortly after dash ends, facing -1",
+        "Actual hit removes intended health",
+        "Actual damage immediately plays the supplied preloaded hurt voice once",
+        "Hurt voice retains natural pitch, has trimmed edge silence and does not loop",
+        "Repeated contact during invulnerability cannot spam the voice",
+        "Shared combat effect pitch changes do not distort the independent voice source",
+        "Hurt voice naturally ends after one play",
+        "A later accepted hit starts one fresh hurt voice",
+        "Test immunity and rejected damage produce no voice",
+        "Ultimate can still start after hurt recovery",
+        "Ultimate protection does not trigger a hurt cry",
+        "Cancelling the test cinematic restores audio and battle clock"
+    ],
+    "failures": []
+}

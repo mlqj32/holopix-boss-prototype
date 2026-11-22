@@ -1,0 +1,13 @@
+{
+    "passed": true,
+    "checks": [
+        "Live HUD reads the replaceable frame and icon configuration",
+        "Opening and ending use different configured expressions",
+        "Missing expressions fall back to the general portrait",
+        "Empty portrait retains the original text-only dialogue",
+        "Spawned combat effects actually advance through configured frames",
+        "Animated effects freeze with the pause menu",
+        "Projectile sprites loop through replacement animation without changing collision logic"
+    ],
+    "failures": []
+}

@@ -1,0 +1,20 @@
+{
+    "passed": true,
+    "checks": [
+        "All 29 real animation frames across the three melee combos have palm anchors",
+        "All animation palm anchors mirror horizontally without changing height",
+        "Actual J combo 1, facing 1: slash starts at the animated palm",
+        "Combo 1, facing 1: slash follows character movement and the next hand pose",
+        "Actual J combo 2, facing 1: slash starts at the animated palm",
+        "Combo 2, facing 1: slash follows character movement and the next hand pose",
+        "Actual J combo 3, facing 1: slash starts at the animated palm",
+        "Combo 3, facing 1: slash follows character movement and the next hand pose",
+        "Actual J combo 1, facing -1: slash starts at the animated palm",
+        "Combo 1, facing -1: slash follows character movement and the next hand pose",
+        "Actual J combo 2, facing -1: slash starts at the animated palm",
+        "Combo 2, facing -1: slash follows character movement and the next hand pose",
+        "Actual J combo 3, facing -1: slash starts at the animated palm",
+        "Combo 3, facing -1: slash follows character movement and the next hand pose"
+    ],
+    "failures": []
+}

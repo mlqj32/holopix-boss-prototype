@@ -1,0 +1,33 @@
+{
+    "passed": true,
+    "checks": [
+        "All 99 frames of the full 3.3-second cinematic are resident before Q",
+        "Cast 1: actual Q input immediately enters protected paused presentation",
+        "1280x720: cinematic covers all four viewport edges and preserves source proportions",
+        "960x720: cinematic covers all four viewport edges and preserves source proportions",
+        "1680x720: cinematic covers all four viewport edges and preserves source proportions",
+        "Cast 1: final Canvas pixels change across opening, middle and finish; poster cannot remain frozen",
+        "Cast 1: cinematic advances independently of the stopped battle clock",
+        "Cast 1: full presentation completes in 3.3 seconds and restores battle",
+        "Cast 2: actual Q input immediately enters protected paused presentation",
+        "Cast 2: final Canvas pixels change across opening, middle and finish; poster cannot remain frozen",
+        "Cast 2: cinematic advances independently of the stopped battle clock",
+        "Cast 2: full presentation completes in 3.3 seconds and restores battle",
+        "Left battle camera stays inside actual arena bounds",
+        "Left collision wall has a visible frost seal at the edge of the viewport",
+        "Left seal coincides with the existing physical wall",
+        "Right battle camera stays inside actual arena bounds",
+        "Right collision wall has a visible frost seal at the edge of the viewport",
+        "Right seal coincides with the existing physical wall",
+        "Winning releases the entrance seal and its collider together"
+    ],
+    "failures": [],
+    "presentedHashes": [
+        1398073293,
+        2270572600,
+        3288507687,
+        1398073293,
+        3207730794,
+        1780880064
+    ]
+}

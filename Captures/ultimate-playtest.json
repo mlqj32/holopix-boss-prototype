@@ -1,0 +1,33 @@
+{
+    "passed": true,
+    "checks": [
+        "Full cinematic frames and opening pose are ready before Q is pressed",
+        "First ultimate is ready for demonstration",
+        "Q-path starts the cut-in and consumes the ready charge",
+        "Cut-in freezes combat and pauses world audio immediately",
+        "Both factions reject damage during the cut-in",
+        "Repeated input cannot start overlapping cut-ins",
+        "Cinematic presents changing frames while world time is zero",
+        "Prepared video responds within 300ms and has an immediate cached opening pose",
+        "Full video has baked approximately 2x playback and supplied natural-speed voice",
+        "Hit-stop completion cannot accidentally unpause the cut-in",
+        "Video advances on unscaled time instead of freezing with the battle",
+        "Actors keep their position and HP throughout playback",
+        "AI, overlapping projectile, and pending floor strike remain suspended",
+        "Battle camera also remains frozen behind the video",
+        "Completing a video preserves an independently acquired menu pause",
+        "Cinematic completes near the configured 3.3 seconds without cutting its ending",
+        "Video restores world audio and delays damage until menu pause ends",
+        "Finished video releases the real three-pulse ultimate attack",
+        "Resuming into an armed hazard does not steal a hit during ultimate recovery",
+        "Normal completion releases every pause and presentation resource",
+        "Ultimate damage cannot refill its own charge meter",
+        "Refilled meter still respects the cooldown",
+        "Missing-clip fallback can still start a legitimate ultimate",
+        "Missing video falls back gracefully and never leaves the game paused",
+        "An ultimate cannot be activated from the pause menu",
+        "Fresh scene can start another cut-in",
+        "Disabling the player during playback safely cancels video and releases pause"
+    ],
+    "failures": []
+}

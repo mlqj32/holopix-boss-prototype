@@ -1,0 +1,22 @@
+{
+    "passed": true,
+    "checks": [
+        "All five sentry states use the delivered art",
+        "Every sentry state changes Sprite in the real Animator",
+        "Approaching the player uses Move and faces right",
+        "Moving to a player on the left flips the delivered sprite",
+        "Holding the firing distance uses Idle",
+        "Sentry telegraph enters the dedicated Attack state",
+        "The attack animation retains actual projectile emission",
+        "A nonlethal hit visibly enters Hurt",
+        "Hurt recovers to the live movement/attack strategy",
+        "Death stays visible with its animation and immediately disables combat collision",
+        "Sentry is removed after its death animation completes",
+        "BOSS uses a dedicated single-shot Cast clip",
+        "BOSS release pose aligns with the existing 0.4s warning",
+        "BOSS release pose aligns with the existing 0.62s warning",
+        "BOSS release pose aligns with the existing 1.1s warning",
+        "Other animation states restore normal playback speed"
+    ],
+    "failures": []
+}

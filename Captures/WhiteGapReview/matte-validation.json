@@ -1,0 +1,10 @@
+{
+  "frames": 217,
+  "checks": {
+    "Run0_gap_transparent": true,
+    "Run0_stocking_preserved": true,
+    "Boss_core_preserved": true,
+    "Boss_core_rim_opaque": true
+  },
+  "problems": []
+}

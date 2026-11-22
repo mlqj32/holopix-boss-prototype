@@ -1,0 +1,1832 @@
+{
+  "frames": 304,
+  "gapPixels": 91821,
+  "restoredHighlightPixels": 16383,
+  "fringePixels": 307952,
+  "details": [
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_000.png",
+      "gapPixels": 1453,
+      "highlightPixels": 0,
+      "fringePixels": 535
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_001.png",
+      "gapPixels": 1411,
+      "highlightPixels": 0,
+      "fringePixels": 555
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_002.png",
+      "gapPixels": 1241,
+      "highlightPixels": 0,
+      "fringePixels": 554
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_003.png",
+      "gapPixels": 1155,
+      "highlightPixels": 0,
+      "fringePixels": 531
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_004.png",
+      "gapPixels": 1157,
+      "highlightPixels": 0,
+      "fringePixels": 535
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_005.png",
+      "gapPixels": 1271,
+      "highlightPixels": 0,
+      "fringePixels": 547
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_006.png",
+      "gapPixels": 1340,
+      "highlightPixels": 0,
+      "fringePixels": 517
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_007.png",
+      "gapPixels": 1385,
+      "highlightPixels": 0,
+      "fringePixels": 529
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_008.png",
+      "gapPixels": 1380,
+      "highlightPixels": 0,
+      "fringePixels": 529
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_009.png",
+      "gapPixels": 1385,
+      "highlightPixels": 0,
+      "fringePixels": 529
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_010.png",
+      "gapPixels": 1340,
+      "highlightPixels": 0,
+      "fringePixels": 517
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_011.png",
+      "gapPixels": 1271,
+      "highlightPixels": 0,
+      "fringePixels": 547
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_012.png",
+      "gapPixels": 1157,
+      "highlightPixels": 0,
+      "fringePixels": 535
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_013.png",
+      "gapPixels": 1155,
+      "highlightPixels": 0,
+      "fringePixels": 531
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_014.png",
+      "gapPixels": 1241,
+      "highlightPixels": 0,
+      "fringePixels": 554
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Idle/frame_015.png",
+      "gapPixels": 1411,
+      "highlightPixels": 0,
+      "fringePixels": 555
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_000.png",
+      "gapPixels": 2980,
+      "highlightPixels": 0,
+      "fringePixels": 820
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_001.png",
+      "gapPixels": 1136,
+      "highlightPixels": 0,
+      "fringePixels": 927
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_002.png",
+      "gapPixels": 964,
+      "highlightPixels": 0,
+      "fringePixels": 887
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_003.png",
+      "gapPixels": 1179,
+      "highlightPixels": 0,
+      "fringePixels": 953
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_004.png",
+      "gapPixels": 1294,
+      "highlightPixels": 0,
+      "fringePixels": 1020
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_005.png",
+      "gapPixels": 207,
+      "highlightPixels": 0,
+      "fringePixels": 924
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_006.png",
+      "gapPixels": 779,
+      "highlightPixels": 0,
+      "fringePixels": 1079
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_007.png",
+      "gapPixels": 1442,
+      "highlightPixels": 0,
+      "fringePixels": 897
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_008.png",
+      "gapPixels": 1023,
+      "highlightPixels": 0,
+      "fringePixels": 875
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Run/frame_009.png",
+      "gapPixels": 748,
+      "highlightPixels": 0,
+      "fringePixels": 1053
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Jump/frame_000.png",
+      "gapPixels": 964,
+      "highlightPixels": 0,
+      "fringePixels": 887
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Jump/frame_001.png",
+      "gapPixels": 1179,
+      "highlightPixels": 0,
+      "fringePixels": 953
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Jump/frame_002.png",
+      "gapPixels": 1294,
+      "highlightPixels": 0,
+      "fringePixels": 1020
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Fall/frame_000.png",
+      "gapPixels": 207,
+      "highlightPixels": 0,
+      "fringePixels": 924
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Fall/frame_001.png",
+      "gapPixels": 1442,
+      "highlightPixels": 0,
+      "fringePixels": 897
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Dash/frame_000.png",
+      "gapPixels": 1136,
+      "highlightPixels": 0,
+      "fringePixels": 927
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Dash/frame_001.png",
+      "gapPixels": 964,
+      "highlightPixels": 0,
+      "fringePixels": 887
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Dash/frame_002.png",
+      "gapPixels": 1179,
+      "highlightPixels": 0,
+      "fringePixels": 953
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Dash/frame_003.png",
+      "gapPixels": 1294,
+      "highlightPixels": 0,
+      "fringePixels": 1020
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee1/frame_000.png",
+      "gapPixels": 559,
+      "highlightPixels": 0,
+      "fringePixels": 581
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee1/frame_001.png",
+      "gapPixels": 535,
+      "highlightPixels": 0,
+      "fringePixels": 561
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee1/frame_002.png",
+      "gapPixels": 829,
+      "highlightPixels": 0,
+      "fringePixels": 567
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee1/frame_003.png",
+      "gapPixels": 616,
+      "highlightPixels": 0,
+      "fringePixels": 733
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee1/frame_004.png",
+      "gapPixels": 2057,
+      "highlightPixels": 0,
+      "fringePixels": 690
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee1/frame_005.png",
+      "gapPixels": 689,
+      "highlightPixels": 0,
+      "fringePixels": 670
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee1/frame_006.png",
+      "gapPixels": 553,
+      "highlightPixels": 0,
+      "fringePixels": 625
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee1/frame_007.png",
+      "gapPixels": 650,
+      "highlightPixels": 0,
+      "fringePixels": 678
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee2/frame_000.png",
+      "gapPixels": 272,
+      "highlightPixels": 0,
+      "fringePixels": 618
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee2/frame_001.png",
+      "gapPixels": 273,
+      "highlightPixels": 0,
+      "fringePixels": 572
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee2/frame_002.png",
+      "gapPixels": 1164,
+      "highlightPixels": 0,
+      "fringePixels": 657
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee2/frame_003.png",
+      "gapPixels": 496,
+      "highlightPixels": 0,
+      "fringePixels": 752
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee2/frame_004.png",
+      "gapPixels": 168,
+      "highlightPixels": 0,
+      "fringePixels": 817
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee2/frame_005.png",
+      "gapPixels": 717,
+      "highlightPixels": 0,
+      "fringePixels": 773
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee2/frame_006.png",
+      "gapPixels": 1078,
+      "highlightPixels": 0,
+      "fringePixels": 660
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee2/frame_007.png",
+      "gapPixels": 385,
+      "highlightPixels": 0,
+      "fringePixels": 670
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee2/frame_008.png",
+      "gapPixels": 375,
+      "highlightPixels": 0,
+      "fringePixels": 572
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_000.png",
+      "gapPixels": 47,
+      "highlightPixels": 0,
+      "fringePixels": 578
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_001.png",
+      "gapPixels": 46,
+      "highlightPixels": 0,
+      "fringePixels": 604
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_002.png",
+      "gapPixels": 47,
+      "highlightPixels": 0,
+      "fringePixels": 696
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_003.png",
+      "gapPixels": 43,
+      "highlightPixels": 0,
+      "fringePixels": 622
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 660
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 682
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_006.png",
+      "gapPixels": 262,
+      "highlightPixels": 0,
+      "fringePixels": 699
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_007.png",
+      "gapPixels": 112,
+      "highlightPixels": 0,
+      "fringePixels": 608
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_008.png",
+      "gapPixels": 49,
+      "highlightPixels": 0,
+      "fringePixels": 655
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_009.png",
+      "gapPixels": 160,
+      "highlightPixels": 0,
+      "fringePixels": 565
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_010.png",
+      "gapPixels": 128,
+      "highlightPixels": 0,
+      "fringePixels": 497
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Melee3/frame_011.png",
+      "gapPixels": 236,
+      "highlightPixels": 0,
+      "fringePixels": 488
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Shoot/frame_000.png",
+      "gapPixels": 1047,
+      "highlightPixels": 0,
+      "fringePixels": 728
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Shoot/frame_001.png",
+      "gapPixels": 1063,
+      "highlightPixels": 0,
+      "fringePixels": 712
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Shoot/frame_002.png",
+      "gapPixels": 1507,
+      "highlightPixels": 0,
+      "fringePixels": 682
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Shoot/frame_003.png",
+      "gapPixels": 1411,
+      "highlightPixels": 0,
+      "fringePixels": 630
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Shoot/frame_004.png",
+      "gapPixels": 1405,
+      "highlightPixels": 0,
+      "fringePixels": 640
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Hurt/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 608
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Hurt/frame_001.png",
+      "gapPixels": 1176,
+      "highlightPixels": 0,
+      "fringePixels": 568
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Hurt/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 521
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Hurt/frame_003.png",
+      "gapPixels": 1176,
+      "highlightPixels": 0,
+      "fringePixels": 568
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_000.png",
+      "gapPixels": 1037,
+      "highlightPixels": 0,
+      "fringePixels": 569
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_001.png",
+      "gapPixels": 1158,
+      "highlightPixels": 0,
+      "fringePixels": 522
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_002.png",
+      "gapPixels": 1502,
+      "highlightPixels": 0,
+      "fringePixels": 577
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_003.png",
+      "gapPixels": 1176,
+      "highlightPixels": 0,
+      "fringePixels": 568
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_004.png",
+      "gapPixels": 897,
+      "highlightPixels": 0,
+      "fringePixels": 515
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_005.png",
+      "gapPixels": 584,
+      "highlightPixels": 0,
+      "fringePixels": 587
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_006.png",
+      "gapPixels": 662,
+      "highlightPixels": 0,
+      "fringePixels": 582
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 2132,
+      "fringePixels": 938
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 739
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 676
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 676
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 613
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 545
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Death/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 425
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_000.png",
+      "gapPixels": 1453,
+      "highlightPixels": 0,
+      "fringePixels": 535
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_001.png",
+      "gapPixels": 1411,
+      "highlightPixels": 0,
+      "fringePixels": 555
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_002.png",
+      "gapPixels": 1241,
+      "highlightPixels": 0,
+      "fringePixels": 554
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_003.png",
+      "gapPixels": 1155,
+      "highlightPixels": 0,
+      "fringePixels": 531
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_004.png",
+      "gapPixels": 1157,
+      "highlightPixels": 0,
+      "fringePixels": 535
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_005.png",
+      "gapPixels": 1271,
+      "highlightPixels": 0,
+      "fringePixels": 547
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_006.png",
+      "gapPixels": 1340,
+      "highlightPixels": 0,
+      "fringePixels": 517
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_007.png",
+      "gapPixels": 1385,
+      "highlightPixels": 0,
+      "fringePixels": 529
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_008.png",
+      "gapPixels": 1380,
+      "highlightPixels": 0,
+      "fringePixels": 529
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_009.png",
+      "gapPixels": 1385,
+      "highlightPixels": 0,
+      "fringePixels": 529
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_010.png",
+      "gapPixels": 1340,
+      "highlightPixels": 0,
+      "fringePixels": 517
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_011.png",
+      "gapPixels": 1271,
+      "highlightPixels": 0,
+      "fringePixels": 547
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_012.png",
+      "gapPixels": 1157,
+      "highlightPixels": 0,
+      "fringePixels": 535
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_013.png",
+      "gapPixels": 1155,
+      "highlightPixels": 0,
+      "fringePixels": 531
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_014.png",
+      "gapPixels": 1241,
+      "highlightPixels": 0,
+      "fringePixels": 554
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Victory/frame_015.png",
+      "gapPixels": 1411,
+      "highlightPixels": 0,
+      "fringePixels": 555
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Ultimate/frame_000.png",
+      "gapPixels": 47,
+      "highlightPixels": 0,
+      "fringePixels": 578
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Ultimate/frame_001.png",
+      "gapPixels": 46,
+      "highlightPixels": 0,
+      "fringePixels": 604
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Ultimate/frame_002.png",
+      "gapPixels": 47,
+      "highlightPixels": 0,
+      "fringePixels": 696
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Ultimate/frame_003.png",
+      "gapPixels": 43,
+      "highlightPixels": 0,
+      "fringePixels": 622
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Ultimate/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 660
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Ultimate/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 682
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Ultimate/frame_006.png",
+      "gapPixels": 262,
+      "highlightPixels": 0,
+      "fringePixels": 699
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Rovi/Ultimate/frame_007.png",
+      "gapPixels": 112,
+      "highlightPixels": 0,
+      "fringePixels": 608
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 182,
+      "fringePixels": 1930
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 199,
+      "fringePixels": 2041
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 7,
+      "fringePixels": 2071
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 190,
+      "fringePixels": 1938
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 103,
+      "fringePixels": 1976
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 25,
+      "fringePixels": 2010
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 166,
+      "fringePixels": 2012
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1986
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 101,
+      "fringePixels": 1928
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 116,
+      "fringePixels": 1941
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1852
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 73,
+      "fringePixels": 1887
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1800
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 15,
+      "fringePixels": 1836
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_014.png",
+      "gapPixels": 0,
+      "highlightPixels": 35,
+      "fringePixels": 1824
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_015.png",
+      "gapPixels": 0,
+      "highlightPixels": 19,
+      "fringePixels": 1952
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_016.png",
+      "gapPixels": 0,
+      "highlightPixels": 91,
+      "fringePixels": 1901
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_017.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1902
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Idle/frame_018.png",
+      "gapPixels": 0,
+      "highlightPixels": 9,
+      "fringePixels": 1942
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 7,
+      "fringePixels": 1894
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 21,
+      "fringePixels": 1916
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 19,
+      "fringePixels": 1828
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 10,
+      "fringePixels": 1654
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 23,
+      "fringePixels": 1722
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 14,
+      "fringePixels": 1719
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1861
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 13,
+      "fringePixels": 1790
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 8,
+      "fringePixels": 1773
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 20,
+      "fringePixels": 1796
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 67,
+      "fringePixels": 1840
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 11,
+      "fringePixels": 1715
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 12,
+      "fringePixels": 1589
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 24,
+      "fringePixels": 1559
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_014.png",
+      "gapPixels": 0,
+      "highlightPixels": 27,
+      "fringePixels": 1824
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_015.png",
+      "gapPixels": 0,
+      "highlightPixels": 27,
+      "fringePixels": 1755
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_016.png",
+      "gapPixels": 0,
+      "highlightPixels": 5,
+      "fringePixels": 1719
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_017.png",
+      "gapPixels": 0,
+      "highlightPixels": 9,
+      "fringePixels": 1937
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Move/frame_018.png",
+      "gapPixels": 0,
+      "highlightPixels": 170,
+      "fringePixels": 1937
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 19,
+      "fringePixels": 1828
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 10,
+      "fringePixels": 1654
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 23,
+      "fringePixels": 1722
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 14,
+      "fringePixels": 1719
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1861
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 13,
+      "fringePixels": 1790
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 8,
+      "fringePixels": 1773
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 20,
+      "fringePixels": 1796
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 67,
+      "fringePixels": 1840
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Rush/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 11,
+      "fringePixels": 1715
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 27,
+      "fringePixels": 1841
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 183,
+      "fringePixels": 1791
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1764
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 6,
+      "fringePixels": 1512
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 21,
+      "fringePixels": 1376
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 12,
+      "fringePixels": 1007
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 917
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 591,
+      "fringePixels": 914
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 39,
+      "fringePixels": 902
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 408,
+      "fringePixels": 1576
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 865,
+      "fringePixels": 2347
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 556,
+      "fringePixels": 1483
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 279,
+      "fringePixels": 1169
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 43,
+      "fringePixels": 968
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_014.png",
+      "gapPixels": 0,
+      "highlightPixels": 298,
+      "fringePixels": 999
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_015.png",
+      "gapPixels": 0,
+      "highlightPixels": 20,
+      "fringePixels": 1635
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_016.png",
+      "gapPixels": 0,
+      "highlightPixels": 13,
+      "fringePixels": 1596
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_017.png",
+      "gapPixels": 0,
+      "highlightPixels": 77,
+      "fringePixels": 1673
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_018.png",
+      "gapPixels": 0,
+      "highlightPixels": 5,
+      "fringePixels": 1781
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_019.png",
+      "gapPixels": 0,
+      "highlightPixels": 12,
+      "fringePixels": 1852
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Cast/frame_020.png",
+      "gapPixels": 0,
+      "highlightPixels": 157,
+      "fringePixels": 1910
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 9,
+      "fringePixels": 1991
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 11,
+      "fringePixels": 1924
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 37,
+      "fringePixels": 1979
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 8,
+      "fringePixels": 2002
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 253,
+      "fringePixels": 1973
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1940
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 45,
+      "fringePixels": 1957
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1806
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1788
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 6,
+      "fringePixels": 1762
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 64,
+      "fringePixels": 1897
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1924
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 6,
+      "fringePixels": 1875
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Phase/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 172,
+      "fringePixels": 1840
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Hurt/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 17,
+      "fringePixels": 1687
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Hurt/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 48,
+      "fringePixels": 1751
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Hurt/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 15,
+      "fringePixels": 1821
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Hurt/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 7,
+      "fringePixels": 1671
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Hurt/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 15,
+      "fringePixels": 1821
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Hurt/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 48,
+      "fringePixels": 1751
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Hurt/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 17,
+      "fringePixels": 1687
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Stagger/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 17,
+      "fringePixels": 1687
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Stagger/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 48,
+      "fringePixels": 1751
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Stagger/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 15,
+      "fringePixels": 1821
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Stagger/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 7,
+      "fringePixels": 1671
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Stagger/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 15,
+      "fringePixels": 1821
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Stagger/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 48,
+      "fringePixels": 1751
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Stagger/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 17,
+      "fringePixels": 1687
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 17,
+      "fringePixels": 1893
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 50,
+      "fringePixels": 1778
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1802
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 19,
+      "fringePixels": 1696
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 21,
+      "fringePixels": 1735
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 30,
+      "fringePixels": 1737
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1651
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 7,
+      "fringePixels": 1459
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 12,
+      "fringePixels": 1328
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1183
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 1081
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 806
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 10,
+      "fringePixels": 671
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 722
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_014.png",
+      "gapPixels": 0,
+      "highlightPixels": 10,
+      "fringePixels": 682
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_015.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 649
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Guardian/Death/frame_016.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 632
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 586
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 557
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 535
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 528
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 527
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 572
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 551
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 552
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 530
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 531
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 514
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 537
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 574
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 486
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Idle/frame_014.png",
+      "gapPixels": 0,
+      "highlightPixels": 5,
+      "fringePixels": 542
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 482
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 10,
+      "fringePixels": 470
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 131,
+      "fringePixels": 569
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 612
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 539
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 137,
+      "fringePixels": 586
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 10,
+      "fringePixels": 529
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 492
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 506
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 124,
+      "fringePixels": 535
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 136,
+      "fringePixels": 527
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 154,
+      "fringePixels": 500
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 540
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 136,
+      "fringePixels": 505
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_014.png",
+      "gapPixels": 0,
+      "highlightPixels": 156,
+      "fringePixels": 492
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_015.png",
+      "gapPixels": 0,
+      "highlightPixels": 137,
+      "fringePixels": 473
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_016.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 481
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_017.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 486
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_018.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 521
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_019.png",
+      "gapPixels": 0,
+      "highlightPixels": 15,
+      "fringePixels": 507
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_020.png",
+      "gapPixels": 0,
+      "highlightPixels": 136,
+      "fringePixels": 480
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Move/frame_021.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 514
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 11,
+      "fringePixels": 542
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 11,
+      "fringePixels": 540
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 586
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 580
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 527
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 555
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 25,
+      "fringePixels": 627
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 23,
+      "fringePixels": 632
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 43,
+      "fringePixels": 583
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 18,
+      "fringePixels": 589
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 36,
+      "fringePixels": 626
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 232,
+      "fringePixels": 532
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 244,
+      "fringePixels": 472
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 538
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_014.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 551
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Attack/frame_015.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 517
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Hurt/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 386,
+      "fringePixels": 569
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Hurt/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 369,
+      "fringePixels": 541
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Hurt/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 289,
+      "fringePixels": 636
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Hurt/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 167,
+      "fringePixels": 631
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Hurt/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 275,
+      "fringePixels": 622
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Hurt/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 362,
+      "fringePixels": 663
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Hurt/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 275,
+      "fringePixels": 622
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Hurt/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 289,
+      "fringePixels": 636
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Hurt/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 386,
+      "fringePixels": 569
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_000.png",
+      "gapPixels": 0,
+      "highlightPixels": 322,
+      "fringePixels": 577
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_001.png",
+      "gapPixels": 0,
+      "highlightPixels": 335,
+      "fringePixels": 555
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_002.png",
+      "gapPixels": 0,
+      "highlightPixels": 323,
+      "fringePixels": 513
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_003.png",
+      "gapPixels": 0,
+      "highlightPixels": 296,
+      "fringePixels": 571
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_004.png",
+      "gapPixels": 0,
+      "highlightPixels": 233,
+      "fringePixels": 521
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_005.png",
+      "gapPixels": 0,
+      "highlightPixels": 220,
+      "fringePixels": 553
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_006.png",
+      "gapPixels": 0,
+      "highlightPixels": 240,
+      "fringePixels": 516
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_007.png",
+      "gapPixels": 0,
+      "highlightPixels": 262,
+      "fringePixels": 519
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_008.png",
+      "gapPixels": 0,
+      "highlightPixels": 265,
+      "fringePixels": 529
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_009.png",
+      "gapPixels": 0,
+      "highlightPixels": 151,
+      "fringePixels": 562
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_010.png",
+      "gapPixels": 0,
+      "highlightPixels": 140,
+      "fringePixels": 538
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_011.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 541
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_012.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 627
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_013.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 513
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_014.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 540
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_015.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 511
+    },
+    {
+      "path": "Assets/Art/Imported/HolopixDelivery/Sentry/Death/frame_016.png",
+      "gapPixels": 0,
+      "highlightPixels": 0,
+      "fringePixels": 512
+    }
+  ]
+}

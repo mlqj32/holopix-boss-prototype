@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dded8f83807bd7444941953bf8418913, type: 3}
+  m_Name: SentryVisuals
+  m_EditorClassIdentifier: Assembly-CSharp::FrostForge.ActorVisuals
+  controller: {fileID: 9100000, guid: 8e0ac46cf342aa4478bbd179adcdee5e, type: 2}
+  animations:
+  - state: Idle
+    clip: {fileID: 7400000, guid: 3f081a2d73345104e88d38fdf00bf9e0, type: 2}
+  - state: Move
+    clip: {fileID: 7400000, guid: ab3fb3a5678f584499561b2a2ce9d481, type: 2}
+  - state: Attack
+    clip: {fileID: 7400000, guid: e549fef107a5c1d478b31b221ea22401, type: 2}
+  - state: Hurt
+    clip: {fileID: 7400000, guid: 5df24b7d43b496643947785fb6aa07bd, type: 2}
+  - state: Death
+    clip: {fileID: 7400000, guid: 299540c1d0083cc4a977d67846a6ce9a, type: 2}
+  offset: {x: 0, y: 0}
+  scale: 1
+  sourceFacesRight: 1
+  portrait: {fileID: 0}
+  alertPortrait: {fileID: 0}
+  relievedPortrait: {fileID: 0}

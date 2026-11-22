@@ -1,0 +1,15 @@
+{
+    "passed": true,
+    "checks": [
+        "New painted arena is the live scene background",
+        "Old terrain graphics and unsupported floating platforms are absent",
+        "Invisible floor is a real solid grid Tile, independent of sprite alpha",
+        "All 13 player and 8 BOSS states use the new art, including fallback action states",
+        "Delivered 6.58-second ultimate and its audio track are wired to the player",
+        "Native floor supports the player across six exploration and BOSS positions",
+        "Painted floor remains registered to the y=-1 collision line while the camera moves",
+        "Every delivered action actually changes Sprite in its live Animator state",
+        "New sprites retain real melee damage and BOSS skill execution"
+    ],
+    "failures": []
+}

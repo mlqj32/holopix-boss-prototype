@@ -1,0 +1,22 @@
+{
+    "passed": true,
+    "checks": [
+        "Numpad Enter reaches the shared confirmation path",
+        "Alt+numpad Enter requests fullscreen without also advancing dialogue",
+        "F11 reaches the same fullscreen toggle as the pause button",
+        "Native player switches to borderless fullscreen",
+        "Native player switches back to a resizable window",
+        "Provided BGM is the live looping streaming music source",
+        "Provided voice retains natural speed with only its leading/trailing silence trimmed",
+        "An immediate opening frame exists and the AI video's old soundtrack cannot double the BGM",
+        "K emits from the animated palm while facing 1",
+        "K emits from the animated palm while facing -1",
+        "A stationary player's camera does not sway or zoom when the BOSS repositions",
+        "Small reverse movement remains within the camera deadzone",
+        "Sustained player movement advances the camera through world space",
+        "The painted floor stays fixed while the camera moves and zooms",
+        "World-anchored painted floor remains aligned with the native collision plane",
+        "The fixed backdrop has bottom shake margin and world continuations"
+    ],
+    "failures": []
+}
